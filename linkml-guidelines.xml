@@ -1120,7 +1120,7 @@ textualReasonAnnotationPropertyIri: rdfs:comment
         the prefix:</para>
 
         <example xml:id="example.naming.conventions.class_uri">
-          <title>Explicitly specifing a prefix-less class URI</title>
+          <title>Explicitly specifying a prefix-less class URI</title>
           <programlisting>
 prefixes:
   myschema: https://example.org/myschema/
@@ -1556,7 +1556,7 @@ classes:
         file.</para>
 
         <para>If that sounds needlessly complicated and confusing, it’s
-        because it is. It would have been much more straigthforward and
+        because it is. It would have been much more straightforward and
         easier, given that both slots are each only used in one class, to
         define them as <emphasis>attributes</emphasis> of their respective
         class, as follows:</para>
@@ -1852,7 +1852,7 @@ classes:
 
       <note>
 
-        <para>The disdvantage of this design is that it does not allow to
+        <para>The disadvantage of this design is that it does not allow to
         express peripheral-specific constraints, such as “there must be at
         least one keyboard” or “there cannot be more than three monitors”.
         This does not negate its benefits in terms of simplicity and
@@ -1989,7 +1989,7 @@ classes:
       authored_by:
         description:
           Identifiers for the author(s) of this book. The value must
-          match the idendifier of an Author object.
+          match the identifier of an Author object.
         range: string
         multivalued: true
 

@@ -1,0 +1,9 @@
+[codespell]
+# Ref: https://github.com/codespell-project/codespell#using-a-config-file
+# imgs/docbook - vendored DocBook stylesheet images and their license text
+skip = .git,.git-meta,.gitignore,.gitattributes,.*cache,*.pdf,*.svg,*.css,.codespellrc,./imgs/docbook
+check-hidden = true
+# ignore-regex =
+ignore-words-list =
+  # XSL-FO (Formatting Objects): fo.xsl, *.fo targets in Makefile
+  fo
